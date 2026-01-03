@@ -1,0 +1,39 @@
+section{
+    width: 80%;
+    margin: auto;
+    gap: 10px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+div{
+    background-color: blue;
+    padding: 30px;
+    border: 4px solid black;
+}
+.a{
+    grid-area: 1/1/4/1;
+    background-color: green;
+}
+.b{
+    grid-area: 1/2/1/4;
+    background-color: green;
+}
+.c{
+     background-color: red;
+}
+.d{
+    background-color: orange;
+}
+.e{
+    background-color: red;
+}
+.f{
+    grid-area: 2/4/4/4;
+    background-color: green;
+.h{
+   background-color: ORANGE;
+ }   
+}
+.g{
+background-color: red;
+}
